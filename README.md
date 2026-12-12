@@ -1,1 +1,1 @@
-# tb1-rh1-t9r
+synthetic rehearsal only
